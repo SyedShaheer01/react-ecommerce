@@ -28,7 +28,7 @@ function Login() {
 
     if(currState === "Signup"){
       try {
-        await axios.post("http://localhost:8000/user/signup",data)
+        await axios.post("https://react-ecommerce-backend-flame.vercel.app/user/signup",data)
         .then(res=>{
 
           console.log(res)
@@ -65,7 +65,7 @@ function Login() {
 
     if(currState === "Login"){
       try {
-        await axios.post("http://localhost:8000/user/login",data)
+        await axios.post("https://react-ecommerce-backend-flame.vercel.app/user/login",data)
         .then(res=>{
           console.log(res)
 
